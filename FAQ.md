@@ -5,4 +5,4 @@ If you tried to use a local DNS name (i.e. http://my-pretty-instance/) the chanc
 You can try the DNS resolving by connecting to your container interactivly and execute a simple ping on your desired host with DNS name and/or ip.
 https://www.letscloud.io/community/how-to-launch-a-docker-container-with-an-interactive-shell
 
-This issue can have several causes. Unfortunately you have to use google and search for solutions that fits your docker/network settings.
+If that fails, you have to fix your docker container. This issue can have several causes. Unfortunately you have to use google and search for solutions that fits your docker/network settings.
