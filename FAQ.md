@@ -1,6 +1,4 @@
-# Welcome the the FAQ! 🔥
-
-> I can't connect to my Spoolman instance. I'm running HomeAssistant in a docker container
+# I can't connect to my Spoolman instance. I'm running HomeAssistant in a docker container
 
 If you tried to use a local DNS name (i.e. http://my-pretty-instance/) the chances are high Home Assistant couldn't find this DNS name. To circumvent this, please try to connect via IP (i.e. http://192.168.1.10/). If you want to access by local DNS name, you have to ensure the Docker Container knows your local DNS server and can get resolved ip addresses for that particular DNS host. 
 
